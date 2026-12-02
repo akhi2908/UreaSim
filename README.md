@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [akhi2908/ProcessSimulator](https://github.com/akhi2908/ProcessSimulator) (folder `UreaSim/`), with its full history. This repository is archived and no longer updated.
+
 # UreaSim
 
 Simulated plant-historian data from a generic urea plant (CO2 stripping), downstream of
